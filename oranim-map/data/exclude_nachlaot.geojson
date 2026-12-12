@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"name":"נחלאות (דרום)","source":"plan 184523 landuse bbox","purpose":"shavaz/hafrash exclusion (out of Oranim scope)"},"geometry":{"type":"Polygon","coordinates":[[[35.208242,31.777443],[35.215336,31.777443],[35.215336,31.783282],[35.208242,31.783282],[35.208242,31.777443]]]}}]}
