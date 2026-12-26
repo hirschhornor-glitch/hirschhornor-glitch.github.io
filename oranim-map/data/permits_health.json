@@ -1,0 +1,310 @@
+{
+  "generated_at": "2026-12-21T05:07:50",
+  "sources": [
+    {
+      "file": "all_permits.json",
+      "label": "היתרים לפי תב\"ע",
+      "refresh": "דו-שבועי (סריקה)",
+      "records": 818,
+      "last_publish": "2026-12-17",
+      "age_days": 4,
+      "status": "green",
+      "notes": []
+    },
+    {
+      "file": "tama38_permits.json",
+      "label": "היתרי תמ\"א 38",
+      "refresh": "דו-שבועי + §149 שבועי",
+      "records": 1367,
+      "last_publish": "2026-12-17",
+      "age_days": 4,
+      "status": "green",
+      "notes": []
+    },
+    {
+      "file": "extra_permits.json",
+      "label": "היתרים משלימים (YK API)",
+      "refresh": "דו-שבועי (סטטוס)",
+      "records": 116,
+      "last_publish": "2026-12-17",
+      "age_days": 4,
+      "status": "info",
+      "notes": [],
+      "status_staleness": {
+        "entries": 116,
+        "open": 111,
+        "not_checked_90d": 0,
+        "not_checked_examples": [],
+        "status_date_older_90d": 94
+      }
+    },
+    {
+      "file": "active_sites.json",
+      "label": "אתרי בנייה פעילים (gov.il)",
+      "refresh": "דו-שבועי (סריקה)",
+      "records": 2,
+      "last_publish": "2026-12-17",
+      "age_days": 4,
+      "status": "green",
+      "notes": []
+    },
+    {
+      "file": "meetings.json",
+      "label": "ישיבות ועדה קרובות",
+      "refresh": "שבועי (ועדות)",
+      "records": 11,
+      "last_publish": "2026-12-21",
+      "age_days": 0,
+      "status": "green",
+      "notes": [
+        "ממתין לפרסום בריצה זו"
+      ]
+    },
+    {
+      "file": "objections_permits.json",
+      "label": "היתרים פתוחים להתנגדות §149",
+      "refresh": "שבועי",
+      "records": 12,
+      "last_publish": "2026-12-20",
+      "age_days": 1,
+      "status": "green",
+      "notes": []
+    },
+    {
+      "file": "unassigned_permits.geojson",
+      "label": "היתרים לא-משויכים (מגוקודד)",
+      "refresh": "לפי צורך",
+      "records": 13,
+      "last_publish": "2026-07-03",
+      "age_days": 171,
+      "status": "info",
+      "notes": []
+    },
+    {
+      "file": "tree_permits.json",
+      "label": "אישורי כריתת עצים",
+      "refresh": "יומי (CI)",
+      "records": 3,
+      "last_publish": "2026-12-20",
+      "age_days": 1,
+      "status": "green",
+      "notes": []
+    },
+    {
+      "file": "field_observations.json",
+      "label": "תצפיות שטח",
+      "refresh": "לפי צורך",
+      "records": 247,
+      "last_publish": "2026-06-21",
+      "age_days": 183,
+      "status": "info",
+      "notes": []
+    },
+    {
+      "file": "occupancy_status.json",
+      "label": "מאוכלס (טופס 4)",
+      "refresh": "לפי צורך",
+      "records": 29,
+      "last_publish": "2026-12-08",
+      "age_days": 13,
+      "status": "info",
+      "notes": []
+    }
+  ],
+  "scan": {
+    "date": "2026-12-16",
+    "removed_flag": false,
+    "raw": "2026-12-17T05:14:58 | date=2026-12-16 | all=new:7,status:17,removed:0 | tama38=new:0,status:10,removed:0",
+    "all": {
+      "new": 7,
+      "status": 17,
+      "removed": 0
+    },
+    "tama38": {
+      "new": 0,
+      "status": 10,
+      "removed": 0
+    },
+    "age_days": 5
+  },
+  "committee_audit": {
+    "date": "2026-12-21",
+    "age_days": 0,
+    "status": "green",
+    "checked": 0,
+    "matched": 0,
+    "missing": 0,
+    "missing_list": []
+  },
+  "known_failures": [
+    {
+      "log": "last_run.log",
+      "sample": "<H1>Access Denied</H1>",
+      "count": 19
+    },
+    {
+      "log": "mavat_sync_last_run.log",
+      "sample": "Waiting 45 seconds to let WAF challenge clear (or for you to solve it manually)...",
+      "count": 2
+    },
+    {
+      "log": "muni_gis_last_run.log",
+      "sample": "ERROR: 12 probe(s) failed (not a 'not found'): ['Ortho032025', 'Ortho062025', 'Ortho092025', 'Ortho122025', 'Ortho032026', 'Ortho062026', 'Ortho092026', 'Ortho1",
+      "count": 1
+    }
+  ],
+  "hidden_permits": {
+    "filtered": {
+      "all_permits": 5,
+      "tama38": 89
+    },
+    "filtered_examples": [
+      "1999/0678.06",
+      "2005/0866.11",
+      "2016/0258.02",
+      "2008/0076.06",
+      "1981/0916.03",
+      "2008/0152.00",
+      "1989/0747.00",
+      "1963/0399.03",
+      "2016/1083.01",
+      "1980/0245.00",
+      "1980/0245.01",
+      "2002/0155.03",
+      "1997/0829.00",
+      "1981/0156.00",
+      "1994/0879.00"
+    ],
+    "cross_attributed": 8,
+    "cross_attributed_examples": [
+      "2021/0479.00",
+      "2022/0311.00",
+      "2024/0568.01",
+      "2021/0112.00",
+      "2025/0258.02",
+      "2017/1080.01",
+      "2025/0102.00",
+      "2025/0225.00"
+    ],
+    "closed_hidden_by_default": 343,
+    "online_submission_units_not_counted": 29,
+    "online_submission_units": 123,
+    "total_hidden": 102
+  },
+  "silent_zero_plans": {
+    "count": 35,
+    "plans": {
+      "1008176": [
+        "2024/0349.00"
+      ],
+      "1032291": [
+        "2023/0248.00"
+      ],
+      "1043702": [
+        "2026/0100.00"
+      ],
+      "1094721": [
+        "1988/0713.02"
+      ],
+      "1095124": [
+        "2026/0452.00",
+        "2026/0475.00"
+      ],
+      "1102136": [
+        "1985/0698.01"
+      ],
+      "1115294": [
+        "2024/0493.00",
+        "2024/0493.01"
+      ],
+      "1131945": [
+        "2025/0235.00"
+      ],
+      "1142629": [
+        "2009/0541.01"
+      ],
+      "1161439": [
+        "2024/0426.01"
+      ],
+      "1179159": [
+        "2025/0014.00"
+      ],
+      "1189281": [
+        "2026/0234.01"
+      ],
+      "1211838": [
+        "1996/0007.04"
+      ],
+      "1218999": [
+        "2024/0466.00"
+      ],
+      "1242700": [
+        "2026/0321.01"
+      ],
+      "1257252": [
+        "2025/0311.00"
+      ],
+      "1360544": [
+        "2026/0460.00"
+      ],
+      "216614": [
+        "2022/0457.00"
+      ],
+      "305904": [
+        "2023/0304.00"
+      ],
+      "492199": [
+        "2000/0393.02"
+      ],
+      "575456": [
+        "2023/0487.00"
+      ],
+      "693432": [
+        "2020/0203.00"
+      ],
+      "706804": [
+        "2016/0602.01"
+      ],
+      "762039": [
+        "2026/0432.00"
+      ],
+      "820761": [
+        "2022/0576.00"
+      ],
+      "861393": [
+        "2023/0128.00"
+      ],
+      "872499": [
+        "2022/0435.00"
+      ],
+      "882571": [
+        "1987/0080.01"
+      ],
+      "889428": [
+        "2022/0497.00",
+        "2024/0385.00"
+      ],
+      "897066": [
+        "2014/0472.01"
+      ],
+      "899880": [
+        "2026/0189.01",
+        "2026/0202.01"
+      ],
+      "923755": [
+        "2026/0441.00"
+      ],
+      "928176": [
+        "2025/0067.00"
+      ],
+      "972968": [
+        "2015/0196.01"
+      ],
+      "998336": [
+        "1983/0195.01"
+      ]
+    },
+    "index_gap": 35,
+    "scraper_suspect": []
+  }
+}

@@ -1,0 +1,595 @@
+{
+ "generated_at": "2026-12-13T21:00:09",
+ "previous_at": "2026-11-29T21:00:09",
+ "first_run": false,
+ "plans": {
+  "ce": 989,
+  "housing": 242
+ },
+ "changed": {
+  "ce": 23,
+  "fund": 3,
+  "rental": 3
+ },
+ "horaot_gap": {
+  "archived": 4607,
+  "in_scope": 989,
+  "missing_count": 16,
+  "missing": [
+   "101-0185306",
+   "101-0466862",
+   "101-1005461",
+   "101-1013911",
+   "101-1082809",
+   "101-1535905",
+   "101-1541549",
+   "101-1547348",
+   "101-1551589",
+   "101-1560895",
+   "101-1578616",
+   "101-1596337",
+   "101-1613553",
+   "101-1621556",
+   "101-1621960",
+   "101-1624592"
+  ]
+ },
+ "by_tab": {
+  "ce": {
+   "101-0672253": {
+    "fields": [
+     "has_licensing_file",
+     "stage"
+    ],
+    "labels": [
+     "תיק רישוי",
+     "שלב"
+    ],
+    "from": {
+     "has_licensing_file": false,
+     "stage": null
+    },
+    "to": {
+     "has_licensing_file": true,
+     "stage": "ג-רישוי בתהליך"
+    }
+   },
+   "101-0661629": {
+    "fields": [
+     "in_construction",
+     "completed",
+     "form4_date",
+     "stage"
+    ],
+    "labels": [
+     "בביצוע",
+     "גמר בנייה",
+     "טופס 4",
+     "שלב"
+    ],
+    "from": {
+     "in_construction": true,
+     "completed": false,
+     "form4_date": null,
+     "stage": "ה-בבנייה"
+    },
+    "to": {
+     "in_construction": false,
+     "completed": true,
+     "form4_date": "16/11/2026",
+     "stage": "ו-גמר בנייה"
+    }
+   },
+   "101-0484477": {
+    "fields": [
+     "in_construction",
+     "stage"
+    ],
+    "labels": [
+     "בביצוע",
+     "שלב"
+    ],
+    "from": {
+     "in_construction": false,
+     "stage": "ד-היתר בנייה"
+    },
+    "to": {
+     "in_construction": true,
+     "stage": "ה-בבנייה"
+    }
+   },
+   "101-0876649": {
+    "fields": [
+     "any_issued",
+     "in_construction",
+     "stage"
+    ],
+    "labels": [
+     "היתר",
+     "בביצוע",
+     "שלב"
+    ],
+    "from": {
+     "any_issued": false,
+     "in_construction": false,
+     "stage": "ג-רישוי בתהליך"
+    },
+    "to": {
+     "any_issued": true,
+     "in_construction": true,
+     "stage": "ה-בבנייה"
+    }
+   },
+   "101-0791467": {
+    "fields": [
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "stage"
+    ],
+    "labels": [
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "שלב"
+    ],
+    "from": {
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "stage": null
+    },
+    "to": {
+     "has_licensing_file": true,
+     "any_issued": true,
+     "in_construction": true,
+     "stage": "ה-בבנייה"
+    }
+   },
+   "101-0794214": {
+    "fields": [
+     "has_licensing_file",
+     "stage"
+    ],
+    "labels": [
+     "תיק רישוי",
+     "שלב"
+    ],
+    "from": {
+     "has_licensing_file": false,
+     "stage": null
+    },
+    "to": {
+     "has_licensing_file": true,
+     "stage": "ג-רישוי בתהליך"
+    }
+   },
+   "101-1388404": {
+    "fields": [
+     "station_desc",
+     "commerce_sqm",
+     "employment_sqm"
+    ],
+    "labels": [
+     "סטטוס",
+     "מסחר",
+     "תעסוקה"
+    ],
+    "from": {
+     "station_desc": "בבדיקה תכנונית",
+     "commerce_sqm": 27945,
+     "employment_sqm": 27945
+    },
+    "to": {
+     "station_desc": "במילוי תנאים להפקדה",
+     "commerce_sqm": 19521,
+     "employment_sqm": 36369
+    }
+   },
+   "101-1304344": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "הכרעה בהתנגדויות / אישור"
+    },
+    "to": {
+     "station_desc": "בהליך אישור"
+    }
+   },
+   "101-1345438": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "בבדיקה תכנונית"
+    },
+    "to": {
+     "station_desc": "במילוי תנאים להפקדה"
+    }
+   },
+   "101-1173947": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "הכרעה בהתנגדויות / אישור"
+    },
+    "to": {
+     "station_desc": "בהליך אישור"
+    }
+   },
+   "101-1469394": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "בבדיקה תכנונית"
+    },
+    "to": {
+     "station_desc": "במילוי תנאים להפקדה"
+    }
+   },
+   "101-1393040": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "בבדיקה תכנונית"
+    },
+    "to": {
+     "station_desc": "במילוי תנאים להפקדה"
+    }
+   },
+   "101-1215656": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    },
+    "to": {
+     "station_desc": "הכרעה בהתנגדויות / אישור"
+    }
+   },
+   "101-1624592": {
+    "fields": [
+     "new"
+    ],
+    "labels": [
+     "תכנית חדשה בדוח"
+    ],
+    "from": {},
+    "to": {}
+   },
+   "101-0731455": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "completed": false
+    }
+   },
+   "101-1125970": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "completed": false
+    }
+   },
+   "101-1354356": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "completed": false
+    }
+   },
+   "101-1353911": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "במילוי תנאים להפקדה"
+    },
+    "to": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    }
+   },
+   "101-1257922": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "במילוי תנאים להפקדה"
+    },
+    "to": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    }
+   },
+   "101-0838490": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "completed": false
+    }
+   },
+   "101-1535905": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "בבדיקה תכנונית"
+    },
+    "to": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    }
+   },
+   "101-1190362": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "completed": false
+    }
+   },
+   "101-0555011": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "completed": false
+    }
+   }
+  },
+  "fund": {
+   "101-0791913": {
+    "fields": [
+     "minahak"
+    ],
+    "labels": [
+     "מינהק"
+    ],
+    "from": {
+     "minahak": "גינות העיר"
+    },
+    "to": {
+     "minahak": "בקעה רבתי"
+    }
+   },
+   "101-1404177": {
+    "fields": [
+     "units_total"
+    ],
+    "labels": [
+     "יח\"ד בתכנית"
+    ],
+    "from": {
+     "units_total": 380
+    },
+    "to": {
+     "units_total": 373
+    }
+   },
+   "101-1494814": {
+    "fields": [
+     "units_total"
+    ],
+    "labels": [
+     "יח\"ד בתכנית"
+    ],
+    "from": {
+     "units_total": 150
+    },
+    "to": {
+     "units_total": 99
+    }
+   }
+  },
+  "rental": {
+   "101-0791913": {
+    "fields": [
+     "minahak"
+    ],
+    "labels": [
+     "מינהק"
+    ],
+    "from": {
+     "minahak": "גינות העיר"
+    },
+    "to": {
+     "minahak": "בקעה רבתי"
+    }
+   },
+   "101-1404177": {
+    "fields": [
+     "units_total"
+    ],
+    "labels": [
+     "יח\"ד בתכנית"
+    ],
+    "from": {
+     "units_total": 380
+    },
+    "to": {
+     "units_total": 373
+    }
+   },
+   "101-1494814": {
+    "fields": [
+     "units_total"
+    ],
+    "labels": [
+     "יח\"ד בתכנית"
+    ],
+    "from": {
+     "units_total": 150
+    },
+    "to": {
+     "units_total": 99
+    }
+   }
+  }
+ }
+}
