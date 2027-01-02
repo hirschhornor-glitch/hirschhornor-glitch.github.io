@@ -1,0 +1,3061 @@
+{
+ "generated_at": "2026-12-27T21:00:10",
+ "previous_at": "2026-12-13T21:00:09",
+ "first_run": false,
+ "plans": {
+  "ce": 993,
+  "housing": 242
+ },
+ "changed": {
+  "ce": 182,
+  "fund": 11,
+  "rental": 2
+ },
+ "horaot_gap": {
+  "archived": 4607,
+  "in_scope": 993,
+  "missing_count": 22,
+  "missing": [
+   "101-0185306",
+   "101-0466862",
+   "101-1005461",
+   "101-1013911",
+   "101-1082809",
+   "101-1204171",
+   "101-1471838",
+   "101-1535905",
+   "101-1541549",
+   "101-1547348",
+   "101-1551589",
+   "101-1560895",
+   "101-1578616",
+   "101-1582204",
+   "101-1596337",
+   "101-1613553",
+   "101-1621556",
+   "101-1621960",
+   "101-1624592",
+   "101-1635325",
+   "101-1636711",
+   "101-1681949"
+  ]
+ },
+ "by_tab": {
+  "ce": {
+   "101-0051813": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-0059238": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0088799": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0112946": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0058735": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0068791": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0068817": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0109694": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0075911": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0059014": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0064295": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0133629": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0116707": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0105130": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0122648": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0063933": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0120584": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0052639": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0051490": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0052555": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0069195": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0064733": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0065870": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0053314": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0146548": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0165233": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0149112": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0126441": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0114850": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0103994": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0069294": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0072371": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0138263": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0056499": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0117879": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0114645": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0187997": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0051854": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0062018": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0054379": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0147140": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0157826": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0072397": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0249912": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0051771": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0071951": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0059097": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0145672": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0115394": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0150805": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0095612": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0283978": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0182618": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0265132": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0198226": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0225367": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0286286": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0299164": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0261289": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0223347": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0067876": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0275636": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0298059": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0375956": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-0149534": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0188912": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0202481": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0251991": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0159533": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0168336": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0078170": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0109876": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0274050": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0126631": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0177634": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0350173": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0228536": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0146803": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0268268": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0127209": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0132076": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0273102": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0182667": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0129312": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0286526": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0331140": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0268219": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0069492": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-0191585": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0173013": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0279836": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0055590": {
+    "fields": [
+     "t5_status",
+     "any_issued",
+     "stage"
+    ],
+    "labels": [
+     "טבלה 5",
+     "היתר",
+     "שלב"
+    ],
+    "from": {
+     "t5_status": "no_xlsx",
+     "any_issued": false,
+     "stage": "ג-רישוי בתהליך"
+    },
+    "to": {
+     "t5_status": "scan",
+     "any_issued": true,
+     "stage": "ד-היתר בנייה"
+    }
+   },
+   "101-0098251": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0141739": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0462770": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0175232": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0672063": {
+    "fields": [
+     "employment_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "תעסוקה",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "employment_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "employment_sqm": 7190,
+     "project_kind": "pure_ce",
+     "t5_status": "success"
+    }
+   },
+   "101-0183756": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0370825": {
+    "fields": [
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0582429": {
+    "fields": [
+     "mixed_other_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מעורב",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "mixed_other_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "mixed_other_sqm": 2765,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0389452": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0499699": {
+    "fields": [
+     "ce_unsplit_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר+תעסוקה יחד",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "ce_unsplit_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "ce_unsplit_sqm": 1833,
+     "project_kind": "pure_ce",
+     "t5_status": "success"
+    }
+   },
+   "101-0388405": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0307116": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0348185": {
+    "fields": [
+     "employment_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "תעסוקה",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "employment_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "employment_sqm": 33092,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0195875": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0301507": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0403907": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0672253": {
+    "fields": [
+     "mixed_other_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מעורב",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "mixed_other_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "mixed_other_sqm": 6700,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0536268": {
+    "fields": [
+     "commerce_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 3991,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0484600": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0420216": {
+    "fields": [
+     "ce_unsplit_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר+תעסוקה יחד",
+     "טבלה 5"
+    ],
+    "from": {
+     "ce_unsplit_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "ce_unsplit_sqm": 360,
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0509497": {
+    "fields": [
+     "mixed_other_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מעורב",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "mixed_other_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "mixed_other_sqm": 1745,
+     "project_kind": "pure_ce",
+     "t5_status": "success"
+    }
+   },
+   "101-0464859": {
+    "fields": [
+     "commerce_sqm",
+     "employment_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "תעסוקה",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "employment_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 2500,
+     "employment_sqm": 6663,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0725663": {
+    "fields": [
+     "commerce_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 29015,
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0623033": {
+    "fields": [
+     "ce_unsplit_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר+תעסוקה יחד",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "ce_unsplit_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "ce_unsplit_sqm": 2407,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0657601": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0733675": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0776021": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0664243": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0619676": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0594457": {
+    "fields": [
+     "mixed_other_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מעורב",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "mixed_other_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "mixed_other_sqm": 1073,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0703967": {
+    "fields": [
+     "mixed_other_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מעורב",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "mixed_other_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "mixed_other_sqm": 1080,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0560805": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0739672": {
+    "fields": [
+     "commerce_sqm",
+     "employment_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "תעסוקה",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "employment_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 464,
+     "employment_sqm": 75,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0646109": {
+    "fields": [
+     "commerce_sqm",
+     "employment_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "תעסוקה",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "employment_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 237,
+     "employment_sqm": 412,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0897389": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0773622": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0777789": {
+    "fields": [
+     "commerce_sqm",
+     "mixed_other_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "מעורב",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "mixed_other_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 521,
+     "mixed_other_sqm": 138,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0285411": {
+    "fields": [
+     "commerce_sqm",
+     "employment_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "תעסוקה",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "employment_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 1150,
+     "employment_sqm": 750,
+     "t5_status": "scan"
+    }
+   },
+   "101-0830695": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0916098": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0185306": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "no_pdf"
+    }
+   },
+   "101-0947671": {
+    "fields": [
+     "commerce_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 104,
+     "t5_status": "scan"
+    }
+   },
+   "101-0692616": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0924530": {
+    "fields": [
+     "commerce_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 760,
+     "t5_status": "scan"
+    }
+   },
+   "101-0944827": {
+    "fields": [
+     "ce_unsplit_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר+תעסוקה יחד",
+     "טבלה 5"
+    ],
+    "from": {
+     "ce_unsplit_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "ce_unsplit_sqm": 600,
+     "t5_status": "scan"
+    }
+   },
+   "101-1005461": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "no_pdf"
+    }
+   },
+   "101-0928283": {
+    "fields": [
+     "commerce_sqm",
+     "employment_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "תעסוקה",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "employment_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 391,
+     "employment_sqm": 403,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-1007442": {
+    "fields": [
+     "commerce_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 297,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0653840": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "scan"
+    }
+   },
+   "101-0955161": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-0834234": {
+    "fields": [
+     "ce_unsplit_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר+תעסוקה יחד",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "ce_unsplit_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "ce_unsplit_sqm": 2191,
+     "project_kind": "pure_ce",
+     "t5_status": "success"
+    }
+   },
+   "101-0744599": {
+    "fields": [
+     "commerce_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 569.68,
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0857326": {
+    "fields": [
+     "commerce_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 1610.42,
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-0948489": {
+    "fields": [
+     "ce_unsplit_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר+תעסוקה יחד",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "ce_unsplit_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "ce_unsplit_sqm": 2831,
+     "project_kind": "pure_ce",
+     "t5_status": "success"
+    }
+   },
+   "101-0885053": {
+    "fields": [
+     "mixed_other_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מעורב",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "mixed_other_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "mixed_other_sqm": 6330,
+     "project_kind": "pure_ce",
+     "t5_status": "success"
+    }
+   },
+   "101-0969469": {
+    "fields": [
+     "ce_unsplit_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר+תעסוקה יחד",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "ce_unsplit_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "ce_unsplit_sqm": 7931,
+     "project_kind": "pure_ce",
+     "t5_status": "success"
+    }
+   },
+   "101-0913988": {
+    "fields": [
+     "commerce_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 860,
+     "project_kind": "mixed_resid",
+     "t5_status": "success"
+    }
+   },
+   "101-0921825": {
+    "fields": [
+     "commerce_sqm",
+     "employment_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "תעסוקה",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "employment_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 122,
+     "employment_sqm": 284,
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-1130897": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-0954743": {
+    "fields": [
+     "ce_unsplit_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר+תעסוקה יחד",
+     "טבלה 5"
+    ],
+    "from": {
+     "ce_unsplit_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "ce_unsplit_sqm": 2470,
+     "t5_status": "scan"
+    }
+   },
+   "101-0810754": {
+    "fields": [
+     "mixed_other_sqm",
+     "project_kind",
+     "t5_status"
+    ],
+    "labels": [
+     "מעורב",
+     "סוג הפרויקט",
+     "טבלה 5"
+    ],
+    "from": {
+     "mixed_other_sqm": 0,
+     "project_kind": null,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "mixed_other_sqm": 5122,
+     "project_kind": "pure_ce",
+     "t5_status": "success"
+    }
+   },
+   "101-0978643": {
+    "fields": [
+     "commerce_sqm",
+     "t5_status"
+    ],
+    "labels": [
+     "מסחר",
+     "טבלה 5"
+    ],
+    "from": {
+     "commerce_sqm": 0,
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "commerce_sqm": 3560,
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-1089580": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-1219609": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-1404177": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "בבדיקה תכנונית"
+    },
+    "to": {
+     "station_desc": "במילוי תנאים להפקדה"
+    }
+   },
+   "101-0466862": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "no_pdf"
+    }
+   },
+   "101-1311414": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-0701037": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-1405166": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "declared_na"
+    }
+   },
+   "101-1582204": {
+    "fields": [
+     "new"
+    ],
+    "labels": [
+     "תכנית חדשה בדוח"
+    ],
+    "from": {},
+    "to": {}
+   },
+   "101-1561513": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "בבדיקה תכנונית"
+    },
+    "to": {
+     "station_desc": "במילוי תנאים להפקדה"
+    }
+   },
+   "101-1596337": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "no_pdf"
+    }
+   },
+   "101-1471838": {
+    "fields": [
+     "new"
+    ],
+    "labels": [
+     "תכנית חדשה בדוח"
+    ],
+    "from": {},
+    "to": {}
+   },
+   "101-1635325": {
+    "fields": [
+     "new"
+    ],
+    "labels": [
+     "תכנית חדשה בדוח"
+    ],
+    "from": {},
+    "to": {}
+   },
+   "101-1283639": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    },
+    "to": {
+     "station_desc": "הכרעה בהתנגדויות / אישור"
+    }
+   },
+   "101-1386671": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    },
+    "to": {
+     "station_desc": "הכרעה בהתנגדויות / אישור"
+    }
+   },
+   "101-1204171": {
+    "fields": [
+     "new"
+    ],
+    "labels": [
+     "תכנית חדשה בדוח"
+    ],
+    "from": {},
+    "to": {}
+   },
+   "101-0797167": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "הכרעה בהתנגדויות / אישור"
+    },
+    "to": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    }
+   },
+   "101-1535905": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "no_pdf"
+    }
+   },
+   "101-1636711": {
+    "fields": [
+     "new"
+    ],
+    "labels": [
+     "תכנית חדשה בדוח"
+    ],
+    "from": {},
+    "to": {}
+   },
+   "101-1339969": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "במילוי תנאים להפקדה"
+    },
+    "to": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    }
+   },
+   "101-0829440": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed",
+     "stage"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה",
+     "שלב"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null,
+     "stage": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": true,
+     "any_issued": true,
+     "in_construction": true,
+     "completed": false,
+     "stage": "ה-בבנייה"
+    }
+   },
+   "101-0915629": {
+    "fields": [
+     "t5_status"
+    ],
+    "labels": [
+     "טבלה 5"
+    ],
+    "from": {
+     "t5_status": "no_xlsx"
+    },
+    "to": {
+     "t5_status": "parser_failed"
+    }
+   },
+   "101-1681949": {
+    "fields": [
+     "new"
+    ],
+    "labels": [
+     "תכנית חדשה בדוח"
+    ],
+    "from": {},
+    "to": {}
+   },
+   "101-0924480": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "completed": false
+    }
+   },
+   "101-1108364": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "במילוי תנאים להפקדה"
+    },
+    "to": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    }
+   },
+   "101-1070911": {
+    "fields": [
+     "station_desc",
+     "has_licensing_file",
+     "any_issued",
+     "in_construction",
+     "completed"
+    ],
+    "labels": [
+     "סטטוס",
+     "תיק רישוי",
+     "היתר",
+     "בביצוע",
+     "גמר בנייה"
+    ],
+    "from": {
+     "station_desc": "בהליך אישור",
+     "has_licensing_file": null,
+     "any_issued": null,
+     "in_construction": null,
+     "completed": null
+    },
+    "to": {
+     "station_desc": "אישור",
+     "has_licensing_file": false,
+     "any_issued": false,
+     "in_construction": false,
+     "completed": false
+    }
+   },
+   "101-1482173": {
+    "fields": [
+     "station_desc"
+    ],
+    "labels": [
+     "סטטוס"
+    ],
+    "from": {
+     "station_desc": "במילוי תנאים להפקדה"
+    },
+    "to": {
+     "station_desc": "הפקדה להתנגדויות/השגות"
+    }
+   },
+   "101-1451186": {
+    "fields": [
+     "gone"
+    ],
+    "labels": [
+     "יצאה מהדוח"
+    ],
+    "from": {},
+    "to": {}
+   },
+   "101-1396472": {
+    "fields": [
+     "gone"
+    ],
+    "labels": [
+     "יצאה מהדוח"
+    ],
+    "from": {},
+    "to": {}
+   }
+  },
+  "fund": {
+   "101-0678920": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 6400000
+    }
+   },
+   "101-0737866": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 12953000
+    }
+   },
+   "101-0764878": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 3500000
+    }
+   },
+   "101-0924480": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 10000000
+    }
+   },
+   "101-0987016": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 12100000
+    }
+   },
+   "101-1062678": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 14000000
+    }
+   },
+   "101-1276328": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 29500000
+    }
+   },
+   "101-1300805": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 20400000
+    }
+   },
+   "101-1404177": {
+    "fields": [
+     "fund.amount_ils"
+    ],
+    "labels": [
+     "סכום הקרן"
+    ],
+    "from": {
+     "fund.amount_ils": null
+    },
+    "to": {
+     "fund.amount_ils": 10000000
+    }
+   },
+   "101-1494814": {
+    "fields": [
+     "units_total"
+    ],
+    "labels": [
+     "יח\"ד בתכנית"
+    ],
+    "from": {
+     "units_total": 99
+    },
+    "to": {
+     "units_total": 64
+    }
+   },
+   "101-1571991": {
+    "fields": [
+     "units_total"
+    ],
+    "labels": [
+     "יח\"ד בתכנית"
+    ],
+    "from": {
+     "units_total": 9
+    },
+    "to": {
+     "units_total": 7
+    }
+   }
+  },
+  "rental": {
+   "101-1494814": {
+    "fields": [
+     "units_total"
+    ],
+    "labels": [
+     "יח\"ד בתכנית"
+    ],
+    "from": {
+     "units_total": 99
+    },
+    "to": {
+     "units_total": 64
+    }
+   },
+   "101-1571991": {
+    "fields": [
+     "units_total"
+    ],
+    "labels": [
+     "יח\"ד בתכנית"
+    ],
+    "from": {
+     "units_total": 9
+    },
+    "to": {
+     "units_total": 7
+    }
+   }
+  }
+ }
+}
